@@ -10,3 +10,4 @@ if (!defined('ABSPATH')) {
 }
 
 require_once __DIR__ . '/includes/faqs.php';
+require_once __DIR__ . '/includes/publico.php';
